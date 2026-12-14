@@ -13,7 +13,7 @@ The two folders above are Git submodules: links to the production branch of each
 
 **Status:** live in dev, test and prod since 23 Oct 2026, with nightly runs, alerts and a weekly digest. **All data is synthetic.**
 
-**Live dashboard:** [lh.kumarnaman.com](https://lh.kumarnaman.com) shows the lakehouse working right now (counts only: rows per layer, runs, delays, failures, the payment stream).
+**Live dashboard:** [lh.kumarnaman.com](https://lh.kumarnaman.com) shows the lakehouse working right now as a 3D picture of both flows (GitHub Actions → Amazon S3 → Bronze → Silver → Gold → group view, and the payment stream through Kafka), each stage with its live state and times, plus the figures below it: rows per layer, runs, delays, failures, the payment stream and access. Counts only. It also has a chat that answers questions about the figures by text or voice in six languages.
 
 ## The problem
 
@@ -65,7 +65,7 @@ Each company has `dev`, `test` and `prod` catalogs with `bronze`, `silver`, `gol
 
 ## Tech stack
 
-Databricks, PySpark, Spark SQL, Delta Lake, Unity Catalog, Auto Loader, Structured Streaming, Kafka, Amazon S3, AWS IAM, GitHub Actions, Databricks Asset Bundles, Python
+Databricks, PySpark, Spark SQL, Delta Lake, Unity Catalog, Auto Loader, Structured Streaming, Kafka, Amazon S3, AWS IAM, GitHub Actions, Databricks Asset Bundles, Python, pytest, ruff, CodeQL
 
 ## Get both projects
 
